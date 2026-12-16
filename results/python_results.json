@@ -1,0 +1,163 @@
+{
+  "thresholds": {
+    "frozen_after": "session1",
+    "grid_step_s": 1.0,
+    "interp_method": "pchip",
+    "level_on_mbps": 1.0,
+    "level_off_mbps": 0.3,
+    "slope_on_mbps_per_s": 1.0,
+    "slope_smooth_s": 5,
+    "slope_latch_s": 30,
+    "merge_gap_s": 15,
+    "min_len_s": 3,
+    "pca_on": 0.6026733588070609
+  },
+  "session1": {
+    "rows": 2701,
+    "duration_s": 2700.0,
+    "dt_min_s": 0.8130000000001019,
+    "dt_max_s": 1.1869999999998981,
+    "avg_rates_Mbps_Mbps_pps_pps": [
+      0.023316675555555555,
+      0.31867614814814815,
+      11.232592592592592,
+      17.915925925925926
+    ],
+    "monotonicity": {
+      "linear": {
+        "negative_steps": 0,
+        "worst_rate_Bps": 0.0
+      },
+      "spline": {
+        "negative_steps": 24072,
+        "worst_rate_Bps": -1398935.5204981565
+      },
+      "pchip": {
+        "negative_steps": 0,
+        "worst_rate_Bps": 0.0
+      }
+    },
+    "leave_one_out_recv": {
+      "linear": {
+        "rms_bytes": 107485.10110802922,
+        "max_abs_bytes": 779894.2759999335
+      },
+      "spline": {
+        "rms_bytes": 102060.88739561848,
+        "max_abs_bytes": 787867.3031647205
+      },
+      "pchip": {
+        "rms_bytes": 101305.67897978438,
+        "max_abs_bytes": 775401.68675825
+      }
+    },
+    "rate_steps": [
+      [
+        "forward",
+        1,
+        0.02608,
+        51.396
+      ],
+      [
+        "backward",
+        1,
+        0.02605,
+        51.396
+      ],
+      [
+        "centered",
+        1,
+        0.02036,
+        27.084
+      ],
+      [
+        "forward",
+        5,
+        0.01434,
+        11.042
+      ],
+      [
+        "backward",
+        5,
+        0.01399,
+        11.042
+      ],
+      [
+        "centered",
+        5,
+        0.01055,
+        6.848
+      ],
+      [
+        "forward",
+        10,
+        0.01065,
+        6.848
+      ],
+      [
+        "backward",
+        10,
+        0.01052,
+        6.848
+      ],
+      [
+        "centered",
+        10,
+        0.00752,
+        4.867
+      ]
+    ],
+    "wrap": {
+      "wraps_found": 1,
+      "worst_rate_before_repair_Mbps": -34346.981808,
+      "max_rate_error_after_repair_Bps": 0.0
+    },
+    "events_found": {
+      "level": 9,
+      "slope": 4,
+      "pca": 4
+    },
+    "reconciliation": [
+      [
+        "bytes_sent",
+        7869378,
+        7865330,
+        7987401,
+        -0.0514,
+        1.4998
+      ],
+      [
+        "bytes_recv",
+        107553200,
+        107549396,
+        111144703,
+        -0.0035,
+        3.3393
+      ],
+      [
+        "packets_sent",
+        30328,
+        30324,
+        30405,
+        -0.0148,
+        0.2549
+      ],
+      [
+        "packets_recv",
+        48373,
+        48368,
+        50282,
+        -0.0103,
+        3.9474
+      ]
+    ],
+    "auc": "no key.csv yet (blind phase)"
+  },
+  "pca_eigenvalues_session1": [
+    3.687981209120626,
+    0.1838663493943246,
+    0.11260482627003053,
+    0.015547615215035325
+  ],
+  "pca_variance_explained_pc1": 0.9219953022801528
+}

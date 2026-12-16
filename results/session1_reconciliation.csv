@@ -1,0 +1,5 @@
+counter,exact,trapezoid,simpson,err_trap_pct,err_simpson_pct
+bytes_sent,7869378,7865330,7987401,-0.0514,1.4998
+bytes_recv,107553200,107549396,111144703,-0.0035,3.3393
+packets_sent,30328,30324,30405,-0.0148,0.2549
+packets_recv,48373,48368,50282,-0.0103,3.9474
