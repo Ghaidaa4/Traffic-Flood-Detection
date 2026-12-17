@@ -151,7 +151,21 @@
         0.0955
       ]
     ],
-    "auc": "no key.csv yet (blind phase)"
+    "auc": {
+      "level": 0.7581059310889007,
+      "slope": 0.9246514992109416,
+      "pca": 0.692575618095739
+    },
+    "false_alarms_per_hour": {
+      "level": 1.33,
+      "slope": 0.0,
+      "pca": 0.0
+    },
+    "floods_detected": {
+      "level": "6/6",
+      "slope": "5/6",
+      "pca": "6/6"
+    }
   },
   "pca_eigenvalues_session1": [
     3.515497634657221,
