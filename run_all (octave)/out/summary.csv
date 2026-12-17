@@ -1,0 +1,3 @@
+session,floods,detected,false_alarm_events,false_alarms_per_hour,median_delay_s,AUC_per_second
+session1,6,6,0,0.00,5.5,0.8158
+session2,6,6,1,1.33,12.5,0.8624
