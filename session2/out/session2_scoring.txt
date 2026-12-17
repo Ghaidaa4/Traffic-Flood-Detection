@@ -1,0 +1,9 @@
+Flood 1 (207-321 s): detected 209-279 s, delay +2.0 s, volume 602.3 MB
+Flood 2 (560-961 s): detected 570-627 s, delay +10.0 s, volume 9.5 MB
+Flood 3 (1158-1282 s): detected 1181-1278 s, delay +23.0 s, volume 13.1 MB
+Flood 4 (1458-1579 s): detected 1471-1578 s, delay +13.0 s, volume 961.8 MB
+Flood 5 (1758-1799 s): detected 1780-1790 s, delay +22.0 s, volume 1.2 MB
+Flood 6 (2055-2119 s): detected 2067-2083 s, delay +12.0 s, volume 4.7 MB
+[session2] Detected 6 of 6 floods; false-alarm events: 3 = 4.0 per hour
+Median detection delay = +12.5 s
+[session2] Level detector AUC (per second) = 0.8624
