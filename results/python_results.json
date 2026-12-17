@@ -173,5 +173,146 @@
     0.15772711162696074,
     0.04439166015332883
   ],
-  "pca_variance_explained_pc1": 0.8788744086643031
+  "pca_variance_explained_pc1": 0.8788744086643031,
+  "session2": {
+    "rows": 2701,
+    "duration_s": 2700.001,
+    "dt_min_s": 0.9909999999999854,
+    "dt_max_s": 1.0090000000000146,
+    "avg_rates_Mbps_Mbps_pps_pps": [
+      0.5314542861280421,
+      4.7567861967458525,
+      87.90589336818763,
+      447.9490933521876
+    ],
+    "monotonicity": {
+      "linear": {
+        "negative_steps": 0,
+        "worst_rate_Bps": 0.0
+      },
+      "spline": {
+        "negative_steps": 23811,
+        "worst_rate_Bps": -1015243.0768489838
+      },
+      "pchip": {
+        "negative_steps": 0,
+        "worst_rate_Bps": 0.0
+      }
+    },
+    "leave_one_out_recv": {
+      "linear": {
+        "rms_bytes": 264830.7987486927,
+        "max_abs_bytes": 2375534.882235527
+      },
+      "spline": {
+        "rms_bytes": 289208.05690970214,
+        "max_abs_bytes": 2873914.038871765
+      },
+      "pchip": {
+        "rms_bytes": 270656.7556611526,
+        "max_abs_bytes": 2598138.6442508698
+      }
+    },
+    "rate_steps": [
+      [
+        "forward",
+        1,
+        0.02792,
+        135.962
+      ],
+      [
+        "backward",
+        1,
+        0.02774,
+        135.962
+      ],
+      [
+        "centered",
+        1,
+        0.02243,
+        129.541
+      ],
+      [
+        "forward",
+        5,
+        0.01673,
+        126.621
+      ],
+      [
+        "backward",
+        5,
+        0.01623,
+        126.621
+      ],
+      [
+        "centered",
+        5,
+        0.0131,
+        109.498
+      ],
+      [
+        "forward",
+        10,
+        0.01325,
+        109.498
+      ],
+      [
+        "backward",
+        10,
+        0.0124,
+        109.498
+      ],
+      [
+        "centered",
+        10,
+        0.00959,
+        96.426
+      ]
+    ],
+    "wrap": {
+      "wraps_found": 1,
+      "worst_rate_before_repair_Mbps": -34259.00015280751,
+      "max_rate_error_after_repair_Bps": 0.0
+    },
+    "events_found": {
+      "level": 11,
+      "slope": 7,
+      "pca": 2
+    },
+    "reconciliation": [
+      [
+        "bytes_sent",
+        179365888,
+        179367926,
+        179349796,
+        0.0011,
+        -0.009
+      ],
+      [
+        "bytes_recv",
+        1605415936,
+        1605416952,
+        1596091675,
+        0.0001,
+        -0.5808
+      ],
+      [
+        "packets_sent",
+        237345,
+        237354,
+        237646,
+        0.0034,
+        0.1265
+      ],
+      [
+        "packets_recv",
+        1209462,
+        1209469,
+        1202573,
+        0.0005,
+        -0.5697
+      ]
+    ],
+    "auc": "no key.csv yet (blind phase)"
+  }
 }

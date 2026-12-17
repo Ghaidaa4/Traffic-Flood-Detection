@@ -1,0 +1,10 @@
+scheme,step_s,quiet_noise_std_Mbps,peak_Mbps
+forward,1,0.02792,135.962
+backward,1,0.02774,135.962
+centered,1,0.02243,129.541
+forward,5,0.01673,126.621
+backward,5,0.01623,126.621
+centered,5,0.0131,109.498
+forward,10,0.01325,109.498
+backward,10,0.0124,109.498
+centered,10,0.00959,96.426
