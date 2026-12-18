@@ -27,7 +27,7 @@ Octave (GNU Octave 9 or Octave Online), from this folder:
     run_all
 
 ## Software versions
-Fill in: Python 3.13.9, NumPy 2.3.5, SciPy 1.16.3, Matplotlib 3.10.6, Octave ___
+Fill in: Python 3.13.9, NumPy 2.3.5, SciPy 1.16.3, Matplotlib 3.10.6, Octave 
 
 ## Video
 Link: ___
