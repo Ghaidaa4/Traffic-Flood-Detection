@@ -1,0 +1,45 @@
+quantity,octave,python,abs_diff
+session1 floods detected,6.0,6,0.0
+session1 false-alarm events,0.0,0,0.0
+session1 median delay (s),5.5,5.5035,0.0035
+session1 AUC per second,0.8158,0.8158,0.0
+session1 flood 1 exact volume (MB),7.85,7.85,0.0
+session1 flood 1 trapezoid volume (MB),7.85,7.85,0.0
+session1 flood 1 Simpson volume (MB),7.67,7.67,0.0
+session1 flood 2 exact volume (MB),65.26,65.26,0.0
+session1 flood 2 trapezoid volume (MB),65.25,65.25,0.0
+session1 flood 2 Simpson volume (MB),61.82,61.82,0.0
+session1 flood 3 exact volume (MB),2096.39,2096.39,0.0
+session1 flood 3 trapezoid volume (MB),2096.39,2096.39,0.0
+session1 flood 3 Simpson volume (MB),2089.77,2089.77,0.0
+session1 flood 4 exact volume (MB),258.87,258.87,0.0
+session1 flood 4 trapezoid volume (MB),255.3,255.3,0.0
+session1 flood 4 Simpson volume (MB),247.16,247.16,0.0
+session1 flood 5 exact volume (MB),587.13,587.13,0.0
+session1 flood 5 trapezoid volume (MB),587.13,587.13,0.0
+session1 flood 5 Simpson volume (MB),585.27,585.27,0.0
+session1 flood 6 exact volume (MB),141.21,141.21,0.0
+session1 flood 6 trapezoid volume (MB),143.46,143.46,0.0
+session1 flood 6 Simpson volume (MB),141.9,141.9,0.0
+session2 floods detected,6.0,6,0.0
+session2 false-alarm events,1.0,1,0.0
+session2 median delay (s),12.5,12.504,0.004
+session2 AUC per second,0.8624,0.8624,0.0
+session2 flood 1 exact volume (MB),602.51,602.51,0.0
+session2 flood 1 trapezoid volume (MB),602.51,602.51,0.0
+session2 flood 1 Simpson volume (MB),594.8,594.8,0.0
+session2 flood 2 exact volume (MB),190.57,190.57,0.0
+session2 flood 2 trapezoid volume (MB),190.58,190.58,0.0
+session2 flood 2 Simpson volume (MB),191.27,191.27,0.0
+session2 flood 3 exact volume (MB),13.6,13.6,0.0
+session2 flood 3 trapezoid volume (MB),13.6,13.6,0.0
+session2 flood 3 Simpson volume (MB),12.67,12.67,0.0
+session2 flood 4 exact volume (MB),961.99,961.99,0.0
+session2 flood 4 trapezoid volume (MB),961.99,961.99,0.0
+session2 flood 4 Simpson volume (MB),963.62,963.62,0.0
+session2 flood 5 exact volume (MB),1.65,1.65,0.0
+session2 flood 5 trapezoid volume (MB),1.65,1.65,0.0
+session2 flood 5 Simpson volume (MB),1.76,1.76,0.0
+session2 flood 6 exact volume (MB),6.53,6.53,0.0
+session2 flood 6 trapezoid volume (MB),6.53,6.53,0.0
+session2 flood 6 Simpson volume (MB),6.07,6.07,0.0
